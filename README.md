@@ -7,3 +7,44 @@ External DayZ bundle for long range: 700 m player range, vehicles, radar.
 fov 4, smooth 5.5, chest. Trigger 60 ms.
 
 Admin loader, DayZ, INSERT. Windows 10/11, Steam, BattlEye.
+
+
+## FAQ
+
+FAQ
+
+**External or internal?** External.
+
+**Free?** Yes.
+
+**Patch day?** Wait for a release.
+
+## Tuning
+
+Tuning
+
+Change one value per match. FOV up only if fights are close, smoothing up if the crosshair overshoots.
+
+## Troubleshooting
+
+Troubleshooting
+
+**No overlay.** Borderless or windowed fullscreen.
+
+**Menu dead.** Run as administrator.
+
+**Nothing attaches.** Start the loader before the game.
+
+**Values wrong after patch.** Update the build.
+
+## Parameters
+
+Parameters
+
+| Name | Default | Range |
+| --- | --- | --- |
+| fov | 6 | 1-25 |
+| smooth | 4.5 | 1-12 |
+| bone | chest | head/chest |
+| visible | on | on/off |
+| range | 450 | 50-900 |
